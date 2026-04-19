@@ -1,0 +1,11 @@
+.vscode/c_cpp_properties.json
+.vscode/launch.json
+obj/main.o
+obj/triangles.o
+obj/point2d.o
+triangle.exe
+myapp.exe
+.vscode/settings.json
+triangles.d
+point2d.d
+main.d

@@ -1,0 +1,5 @@
+#Laporan Assignment 3
+
+Dalam tugas kali ini terdapat 2 class, yang pertama yaitu point2d yang berisikan tiga nilai sumbu x, y, dan z. yang dimana akan dijadikan dalam satu fungsi yang mendefinisikan nilai-nilai tersebut menjadi sebuah titik. Kedua terdapat fungsi yang mengubah 3 nilai titik yang telah dikumpulkan melalui fungsi point2d untuk mendefinisikan jenis segitiga yang terbentuk melalui titik-titik yang telah diberikan.
+
+Input pertama merupakan jumlah segitiga yang ingin di cek jenis segitiga, lalu terdapat input x y z sesuai segitiga yang ingin di cek. untuk pengecekan terdapat pada triangles.cpp yang terdapat pada fungsi TriangleType(). Didalam fungsi tersebut terdapat pengecekan seperti, jika sama kaki, dua sisi yang sama, sama sisi semua sisi harus sama, lalu siku-siku yang dicek menggunakan pythagoras.
